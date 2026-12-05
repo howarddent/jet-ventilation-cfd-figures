@@ -15,6 +15,18 @@ colours. By now the trachea above the catheter tip is all room air drawn
 in through the glottis. Below it is mostly air with some jet O2 and lung
 gas, and the left main bronchus still holds the most lung gas (orange).*
 
+![Flow direction in the same airway at 20 ms: red towards the lungs, blue towards the mouth](LES_trachea-biro-4bar-PEEP5-glottis-inc/LES_trachea-biro-4bar-PEEP5-glottis-inc_flow-direction_20.00ms.png)
+
+*The same run at the same moment, coloured by flow direction: speed along
+the airway, red towards the lungs and blue towards the mouth, with
+in-plane streamlines (the last frame of
+[the flow-direction animation](LES_trachea-biro-4bar-PEEP5-glottis-inc/LES_trachea-biro-4bar-PEEP5-glottis-inc_flow-direction_0-20.00ms_animation.mp4)).
+Room air is drawn in through the glottis as a fast stream along both sides
+of the catheter, about 170 L/min, 2.5 times the 67 L/min jet. Below the tip
+the jet core fills the middle of the trachea, and patches of flow back
+towards the mouth persist along the walls and at the bronchial entrances.
+About 69 % of the flow goes down the right main bronchus.*
+
 **[CAPTIONS.md](CAPTIONS.md) explains every figure: the case, settings,
 turbulence model and what to read from it. Read its opening section first.**
 The runs use different turbulence models (`LES_` and `LAM_`
