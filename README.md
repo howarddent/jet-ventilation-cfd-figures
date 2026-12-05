@@ -4,6 +4,17 @@ Still images and animations from OpenFOAM simulations of jet ventilation
 of the airway, and of the spread of spinal bupivacaine in a glass-spine
 model.
 
+![Gas mixture in the trachea and main bronchi 20 ms after a 4 bar Biro catheter jet starts, with a model glottis and 5 cmH2O PEEP](LES_trachea-biro-4bar-PEEP5-glottis-inc/LES_trachea-biro-4bar-PEEP5-glottis-inc_gas-mixture-RGB_20.00ms.png)
+
+*Biro catheter jet at 4 bar in an adult trachea with a model glottis and
+5 cmH2O PEEP, wall-modelled LES: the gas mixture 20 ms after the jet starts
+(the last frame of
+[the animation](LES_trachea-biro-4bar-PEEP5-glottis-inc/LES_trachea-biro-4bar-PEEP5-glottis-inc_gas-mixture-RGB_0-20.00ms_animation.mp4)).
+Blue is room air, green jet O2 and red lung gas, mixing as additive
+colours. By now the trachea above the catheter tip is all room air drawn
+in through the glottis. Below it is mostly air with some jet O2 and lung
+gas, and the left main bronchus still holds the most lung gas (orange).*
+
 **[CAPTIONS.md](CAPTIONS.md) explains every figure: the case, settings,
 turbulence model and what to read from it. Read its opening section first.**
 The runs use different turbulence models (`LES_` and `LAM_`
