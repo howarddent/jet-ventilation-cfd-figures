@@ -27,6 +27,18 @@ the jet core fills the middle of the trachea, and patches of flow back
 towards the mouth persist along the walls and at the bronchial entrances.
 About 69 % of the flow goes down the right main bronchus.*
 
+![Static pressure on the laryngoscope mid-plane at 20 ms, Lindholm laryngoscope with a jet cannula, model glottis and 4 mm tracheal stenosis](LES_lindholm-trachea-gap3mm-tilt10-glottis-stenosis/LES_lindholm-trachea-gap3mm-tilt10-glottis-stenosis_pressure-midplane_20.00ms.png)
+
+*Jet ventilation at 3 bar O2 through a cannula on a Lindholm laryngoscope,
+with a model glottis and a 4 mm stenosis 40 mm below it, wall-modelled LES:
+static pressure on the laryngoscope's mid-plane 20 ms after the jet starts
+(the last frame of
+[the pressure animation](LES_lindholm-trachea-gap3mm-tilt10-glottis-stenosis/LES_lindholm-trachea-gap3mm-tilt10-glottis-stenosis_pressure-midplane_0.25-20.00ms_animation.mp4)).
+The scale is cmH2O relative to the room, with contours every 2 cmH2O. The
+trachea between the glottis and the stenosis has filled to about
+14 cmH2O and is still rising. Almost all of that pressure is lost across
+the ring, and the trachea below it stays near room pressure.*
+
 **[CAPTIONS.md](CAPTIONS.md) explains every figure: the case, settings,
 turbulence model and what to read from it. Read its opening section first.**
 The runs use different turbulence models (`LES_` and `LAM_`
