@@ -39,6 +39,17 @@ trachea between the glottis and the stenosis has filled to about
 14 cmH2O and is still rising. Almost all of that pressure is lost across
 the ring, and the trachea below it stays near room pressure.*
 
+![Numerical schlieren of the shock cells at the tip of a 4 bar jet catheter](LES_centred-4bar/LES_centred-4bar_shockcells_schlieren_1.976ms.png)
+
+*Shock cells at the catheter tip: a numerical schlieren (|grad rho|,
+clipped at 1.2e4 kg/m4) of the first 12 mm beyond a 1 mm nozzle at 4 bar,
+centred-jet LES, instantaneous at 1.976 ms. The nozzle is choked and
+underexpanded: it discharges at 211 kPa into 101 kPa. So the gas leaves at
+the speed of sound and then relaxes through a train of expansion fans and
+oblique shocks, the "Mach diamonds", peaking at Mach 2.7. The cells are
+about 1.5 mm apart, and five or six of them survive before turbulence
+breaks the supersonic core up.*
+
 **[CAPTIONS.md](CAPTIONS.md) explains every figure: the case, settings,
 turbulence model and what to read from it. Read its opening section first.**
 The runs use different turbulence models (`LES_` and `LAM_`
